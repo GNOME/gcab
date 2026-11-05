@@ -7,83 +7,91 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gcab master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gcab/issues\n"
-"POT-Creation-Date: 2023-01-04 09:03+0000\n"
-"PO-Revision-Date: 2026-03-15 12:17+0500\n"
+"POT-Creation-Date: 2026-10-26 10:42+0000\n"
+"PO-Revision-Date: 2026-11-05 20:50+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <Kazakh>\n"
 "Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
-#: src/gcab.c:82
+#: src/gcab.c:83
 msgid "Dumping data to:"
 msgstr "Деректерді келесіге дамптау:"
 
-#: src/gcab.c:114
+#: src/gcab.c:120
 msgid "Print program version"
 msgstr "Бағдарлама нұсқасын шығару"
 
-#: src/gcab.c:115
+#: src/gcab.c:121
 msgid "Be verbose"
 msgstr "Егжей-тегжейлі болу"
 
-#: src/gcab.c:116
+#: src/gcab.c:122
 msgid "Create archive"
 msgstr "Архив құру"
 
-#: src/gcab.c:117
+#: src/gcab.c:123
 msgid "Extract all files"
 msgstr "Барлық файлдарды тарқату"
 
-#: src/gcab.c:118
+#: src/gcab.c:125
+msgid "Refuse to extract more than N bytes (0 for unlimited)"
+msgstr "N байттан артық тарқатудан бас тарту (шектеусіз үшін 0)"
+
+#: src/gcab.c:125
+msgid "N"
+msgstr "N"
+
+#: src/gcab.c:126
 msgid "Dump reserved and extra data"
 msgstr "Резервтелген және қосымша деректерді дамптау"
 
-#: src/gcab.c:119
+#: src/gcab.c:127
 msgid "List content"
 msgstr "Мазмұнын тізімдеу"
 
-#: src/gcab.c:120
+#: src/gcab.c:128
 msgid "List content with file details"
 msgstr "Файл мәліметтерімен мазмұнын тізімдеу"
 
-#: src/gcab.c:121
+#: src/gcab.c:129
 msgid "Change to directory DIR"
 msgstr "DIR бумасына ауысу"
 
-#: src/gcab.c:121
+#: src/gcab.c:129
 msgid "DIR"
 msgstr "БУМА"
 
-#: src/gcab.c:122
+#: src/gcab.c:130
 msgid "Use zip compression"
 msgstr "zip сығуын қолдану"
 
-#: src/gcab.c:123
+#: src/gcab.c:131
 msgid "Do not include path"
 msgstr "Жолды қоспау"
 
-#: src/gcab.c:124
+#: src/gcab.c:132
 msgid "Reserve space in cabinet for signing (e.g. -s 6144 reserves 6K bytes)"
 msgstr ""
 "Қол қою үшін кабинет ішінде орын қалдыру (мысалы, -s 6144 параметрі 6 КБ "
 "резервтейді)"
 
-#: src/gcab.c:125
+#: src/gcab.c:133
 msgid "FILE INPUT_FILES..."
 msgstr "ФАЙЛ КІРІС_ФАЙЛДАРЫ..."
 
-#: src/gcab.c:139
+#: src/gcab.c:144
 msgid "- create a Cabinet file"
 msgstr "- Cabinet файлын құру"
 
-#: src/gcab.c:140
+#: src/gcab.c:145
 msgid "Report bugs to:"
 msgstr "Қателер туралы хабарлау:"
 
-#: src/gcab.c:142
+#: src/gcab.c:147
 msgid ""
 "gcab saves many files together into a cabinet archive, and can restore\n"
 "individual files from the archive."
@@ -91,58 +99,65 @@ msgstr ""
 "gcab бірнеше файлды бірге кабинет архивіне сақтайды және архивтен\n"
 "жеке файлдарды қалпына келтіре алады."
 
-#: src/gcab.c:149
+#: src/gcab.c:154
 msgid "Option parsing failed"
 msgstr "Опцияларды талдау сәтсіз аяқталды"
 
-#: src/gcab.c:159
+#: src/gcab.c:164
 msgid "Please specify a single operation"
 msgstr "Бір ғана операцияны көрсетіңіз"
 
-#: src/gcab.c:164
+#: src/gcab.c:169
+msgid "Extraction size limit must not be negative"
+msgstr "Шығарып алу өлшемінің шегі теріс болмауы керек"
+
+#: src/gcab.c:174
+msgid "Reserved space must be between 0 and 65535 bytes"
+msgstr "Резервтелген орын 0 және 65535 байт арасында болуы керек"
+
+#: src/gcab.c:179
 msgid "Cabinet file must be specified"
 msgstr "Cabinet файлы көрсетілуі тиіс"
 
-#: src/gcab.c:180
-msgid "Cannot open file for reading"
-msgstr "Файлды оқу үшін ашу мүмкін емес"
-
-#: src/gcab.c:184
+#: src/gcab.c:194
 msgid "Error reading"
 msgstr "Оқу қатесі"
 
-#: src/gcab.c:206
+#: src/gcab.c:224
 msgid "<unknown-date>"
 msgstr "<белгісіз-күн>"
 
-#: src/gcab.c:219
+#: src/gcab.c:239
 msgid "Error during extraction"
 msgstr "Тарқату кезіндегі қате"
 
-#: src/gcab.c:234
+#: src/gcab.c:255
 msgid "Error while reading signature"
 msgstr "Қолтаңбаны оқу кезіндегі қате"
 
-#: src/gcab.c:246
+#: src/gcab.c:267
 msgid "No input files specified"
 msgstr "Кіріс файлдары көрсетілмеген"
 
-#: src/gcab.c:265
+#: src/gcab.c:286
 msgid "Cannot add file"
 msgstr "Файлды қосу мүмкін емес"
 
-#: src/gcab.c:271
+#: src/gcab.c:292
 msgid "No files to be archived"
 msgstr "Архивтелетін файлдар жоқ"
 
-#: src/gcab.c:279
+#: src/gcab.c:300
 msgid "Cannot create cab file"
 msgstr "cab файлын құру мүмкін емес"
 
-#: src/gcab.c:285
+#: src/gcab.c:306
 msgid "Cannot add folder to cab file"
 msgstr "cab файлына буманы қосу мүмкін емес"
 
-#: src/gcab.c:295
+#: src/gcab.c:316
 msgid "Cannot write cab file"
 msgstr "cab файлын жазу мүмкін емес"
+
+#~ msgid "Cannot open file for reading"
+#~ msgstr "Файлды оқу үшін ашу мүмкін емес"
