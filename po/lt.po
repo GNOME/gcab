@@ -7,84 +7,92 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gcab master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gcab/issues\n"
-"POT-Creation-Date: 2021-04-12 11:14+0000\n"
-"PO-Revision-Date: 2021-09-06 14:00+0300\n"
-"Last-Translator: Aurimas Černius <aurisc4@gmail.com>\n"
+"POT-Creation-Date: 2026-10-26 10:42+0000\n"
+"PO-Revision-Date: 2026-11-21 22:19+0200\n"
+"Last-Translator: Aurimas Černius <aurimas.cernius@mailo.com>\n"
 "Language-Team: Lietuvių <gnome-lt@lists.akl.lt>\n"
 "Language: lt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
-"%100<10 || n%100>=20) ? 1 : 2)\n"
-"X-Generator: Gtranslator 40.0\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: src/gcab.c:82
+#: src/gcab.c:83
 msgid "Dumping data to:"
 msgstr "Duomenys įrašomi į:"
 
-#: src/gcab.c:114
+#: src/gcab.c:120
 msgid "Print program version"
 msgstr "Atspausdinti programos versiją"
 
-#: src/gcab.c:115
+#: src/gcab.c:121
 msgid "Be verbose"
 msgstr "Būti išsamiu"
 
-#: src/gcab.c:116
+#: src/gcab.c:122
 msgid "Create archive"
 msgstr "Sukurti archyvą"
 
-#: src/gcab.c:117
+#: src/gcab.c:123
 msgid "Extract all files"
 msgstr "Išskleisti visus failus"
 
-#: src/gcab.c:118
+#: src/gcab.c:125
+msgid "Refuse to extract more than N bytes (0 for unlimited)"
+msgstr "Atsisakyti išskleisti daugiau nei N baitų (0 neriboja)"
+
+#: src/gcab.c:125
+msgid "N"
+msgstr "N"
+
+#: src/gcab.c:126
 msgid "Dump reserved and extra data"
 msgstr "Įrašyti rezervuotus ir papildomus duomenis"
 
-#: src/gcab.c:119
+#: src/gcab.c:127
 msgid "List content"
 msgstr "Išvardinti turinį"
 
-#: src/gcab.c:120
+#: src/gcab.c:128
 msgid "List content with file details"
 msgstr "Išvardinti turinį su failų informacija"
 
-#: src/gcab.c:121
+#: src/gcab.c:129
 msgid "Change to directory DIR"
 msgstr "Keisti aplanką į KAT"
 
-#: src/gcab.c:121
+#: src/gcab.c:129
 msgid "DIR"
 msgstr "KAT"
 
-#: src/gcab.c:122
+#: src/gcab.c:130
 msgid "Use zip compression"
 msgstr "Naudoti zip suspaudimą"
 
-#: src/gcab.c:123
+#: src/gcab.c:131
 msgid "Do not include path"
 msgstr "Neįtraukti kelio"
 
-#: src/gcab.c:124
+#: src/gcab.c:132
 msgid "Reserve space in cabinet for signing (e.g. -s 6144 reserves 6K bytes)"
 msgstr ""
 "Rezervuoti vietos archyve pasirašymui (pvz. -s 6144 rezervuoja 6K baitų)"
 
-#: src/gcab.c:125
+#: src/gcab.c:133
 msgid "FILE INPUT_FILES..."
 msgstr "FILE ĮVESTIES_FAILAI..."
 
-#: src/gcab.c:139
+#: src/gcab.c:144
 msgid "- create a Cabinet file"
 msgstr "- sukurti Cabinet failą"
 
-#: src/gcab.c:140
+#: src/gcab.c:145
 msgid "Report bugs to:"
 msgstr "Pranešti apie klaidas adresu:"
 
-#: src/gcab.c:142
+#: src/gcab.c:147
 msgid ""
 "gcab saves many files together into a cabinet archive, and can restore\n"
 "individual files from the archive."
@@ -92,61 +100,68 @@ msgstr ""
 "gcab įrašo daug failų kartu viename cabinet archyve ir gali atkurti\n"
 "pavienius failus iš archyvo."
 
-#: src/gcab.c:149
+#: src/gcab.c:154
 msgid "Option parsing failed"
-msgstr "nepavyko perskaityti parametro"
+msgstr "Nepavyko perskaityti parametro"
 
-#: src/gcab.c:159
+#: src/gcab.c:164
 msgid "Please specify a single operation"
 msgstr "Nurodykite vieną veiksmą"
 
-#: src/gcab.c:164
+#: src/gcab.c:169
+msgid "Extraction size limit must not be negative"
+msgstr "Išskleidimo limitas negali būti neigiamas"
+
+#: src/gcab.c:174
+msgid "Reserved space must be between 0 and 65535 bytes"
+msgstr "Rezervuota vieta turi būti nuo 0 iki 65535 baitų"
+
+#: src/gcab.c:179
 msgid "Cabinet file must be specified"
-msgstr "turi būti nurodytas cabinet failas"
+msgstr "Turi būti nurodytas cabinet failas"
 
-#: src/gcab.c:180
-msgid "Cannot open file for reading"
-msgstr "nepavyksta atverti skaitymui"
-
-#: src/gcab.c:184
+#: src/gcab.c:194
 msgid "Error reading"
-msgstr "klaida skaitant"
+msgstr "Klaida skaitant"
 
-#: src/gcab.c:206
+#: src/gcab.c:224
 msgid "<unknown-date>"
 msgstr "<unknown-date>"
 
-#: src/gcab.c:219
+#: src/gcab.c:239
 msgid "Error during extraction"
-msgstr "klaida išskleidžiant"
+msgstr "Klaida išskleidžiant"
 
-#: src/gcab.c:234
+#: src/gcab.c:255
 msgid "Error while reading signature"
-msgstr "klaida skaitant parašą"
+msgstr "Klaida skaitant parašą"
 
-#: src/gcab.c:246
+#: src/gcab.c:267
 msgid "No input files specified"
-msgstr "turi būti nurodyti įvesties failai"
+msgstr "Turi būti nurodyti įvesties failai"
 
-#: src/gcab.c:265
+#: src/gcab.c:286
 msgid "Cannot add file"
 msgstr "Nepavyksta pridėti failo"
 
-#: src/gcab.c:271
+#: src/gcab.c:292
 msgid "No files to be archived"
-msgstr "nėra archyvuojamų failų"
+msgstr "Nėra archyvuojamų failų"
 
-#: src/gcab.c:279
+#: src/gcab.c:300
 msgid "Cannot create cab file"
-msgstr "nepavyksta sukurti cab failo"
+msgstr "Nepavyksta sukurti cab failo"
 
-#: src/gcab.c:285
+#: src/gcab.c:306
 msgid "Cannot add folder to cab file"
-msgstr "nepavyksta pridėti aplanko į cab failą"
+msgstr "Nepavyksta pridėti aplanko į cab failą"
 
-#: src/gcab.c:295
+#: src/gcab.c:316
 msgid "Cannot write cab file"
-msgstr "nepavyksta įrašyti cab failo"
+msgstr "Nepavyksta įrašyti cab failo"
+
+#~ msgid "Cannot open file for reading"
+#~ msgstr "nepavyksta atverti skaitymui"
 
 #~ msgid "Removing leading '%s' from member names"
 #~ msgstr "Šalinami „%s“ narių pavadinimų pradžiose"
